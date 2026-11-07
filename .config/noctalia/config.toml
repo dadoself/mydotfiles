@@ -1,0 +1,50 @@
+[desktop_widgets]
+enabled = false
+
+[idle]
+behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 300.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    locked_timeout = 15.0
+    timeout = 180.0
+
+[lockscreen_widgets]
+enabled = false
+
+[nightlight]
+enabled = true
+
+[shell]
+launch_apps_as_systemd_services = true
+polkit_agent = true
+
+    [shell.launcher]
+    app_grid = true
+    default_view = "pinned"
+    track_usage = false
+
+    [shell.screenshot]
+    directory = "~/Pictures/Screenshots"
+
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "vibrant"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "gtk3", "gtk4", "kcolorscheme", "niri", "qt" ]
+
+[wallpaper]
+directory = "~/Pictures/Wallpapers"
