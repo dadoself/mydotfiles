@@ -1,0 +1,22 @@
+output eDP-1 {
+    mode 2560x1440
+    position 0,0
+    scale 1.5
+    alias $INTERNAL
+}
+
+output "*BenQ*XL2420T*" {
+    mode 1920x1080
+    position 0,0
+    scale 1
+    alias $HOME_BENQ
+}
+
+profile internal_only {
+    output $INTERNAL enable
+}
+
+profile home_studio {
+    output $HOME_BENQ enable
+    output $INTERNAL enable position 1920,360 scale 2
+}
