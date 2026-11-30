@@ -7,7 +7,6 @@ set expandtab
 set number
 set shiftwidth=4
 set tabstop=4
-
-colors theme
+set viminfofile=NONE
 
 inoremap jk <ESC>
