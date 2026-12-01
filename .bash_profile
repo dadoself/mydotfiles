@@ -1,15 +1,9 @@
-export HISTFILE=~/.histfile
-export HISTSIZE=5000
-export HISTFILESIZE=$HISTSIZE
+#
+# ~/.bash_profile
+#
 
-export VDPAU_DRIVER=va_gl
+export PATH="$PATH:~/.local/bin"
 
-export PATH=~/.local/bin:$PATH
-
-eval "$(keychain --clear --confhost --eval --quiet)"
-
-if [ "$(tty)" = "/dev/tty1" ]; then
-    exec env $(cat ~/.config/sway/env) sway
-fi
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 
 [[ -f ~/.bashrc ]] && . ~/.bashrc
