@@ -1,0 +1,2 @@
+#!/bin/sh
+exec gitui --directory "$HOME/.mydotfiles/" --workdir "$HOME" "$@"
