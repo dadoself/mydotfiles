@@ -1,5 +1,5 @@
 [credential]
     helper = /usr/lib/git-core/git-credential-libsecret
 
-[includeIf "hasconfig:remote.*.url:git@*---dado:*/**"]
+[includeIf "hasconfig:remote.*.url:*---dado:*/**"]
     path = config-dado
