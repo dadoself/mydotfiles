@@ -8,7 +8,7 @@
 source ~/.config/broot/launcher/bash/br
 
 alias ls='ls -ah --group-directories-first --color=auto'
-alias eza='eza -a --group-directories-first'
+alias eza='eza -ag --group-directories-first'
 
 alias diff='diff --color=auto'
 alias grep='grep --color=auto'
