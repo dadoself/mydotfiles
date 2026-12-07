@@ -25,7 +25,6 @@
 .config/qt5ct/
 .config/qt6ct/
 .config/recent-files.json
-.config/rucola/
 .config/systemd/user/*.wants/
 .config/task/hooks/
 .config/television/
